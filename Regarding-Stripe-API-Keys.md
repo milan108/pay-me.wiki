@@ -1,0 +1,2 @@
+The public key is hard coded in gui.react/App.js.
+I stored my private key in a gitignored "stripe.json" in the root of the API directory (express.api is one of them,but I may add more). The JSON I used was just a single key value pair {"secret" : "insert private key"}. 
